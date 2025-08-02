@@ -1,0 +1,5 @@
+local_qdrant
+.env
+feedback_log.txt
+venv
+app/__pycache__
